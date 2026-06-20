@@ -1,0 +1,25 @@
+﻿<Window x:Class="DiscountGemelModel.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:DiscountGemelModel"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800" Loaded="Window_Loaded">
+    <Grid>
+        <Button x:Name="btnStart" Content="Gemel Report" HorizontalAlignment="Left" Margin="253,190,0,0" VerticalAlignment="Top" Width="75" Click="BtnStart_Click"/>
+        <Button x:Name="btnSmiles" Content="Smiles" HorizontalAlignment="Left" Height="30" Margin="253,338,0,0" VerticalAlignment="Top" Width="105" Click="BtnSmiles_Click" RenderTransformOrigin="0.481,2.583"/>
+        <Button x:Name="btnFMRmodel" Visibility="Hidden" Content="FMR Model" HorizontalAlignment="Left" Margin="597,160,0,0" VerticalAlignment="Top" Width="75" Click="BtnFMRmodel_Click"/>
+        <Button x:Name="btnMakeExcelFRM" Content="Make Excel FMR" HorizontalAlignment="Left" Margin="547,92,0,0" VerticalAlignment="Top" Width="129" Height="24" Click="BtnMakeExcelFRM_Click" RenderTransformOrigin="0.609,-2.229" Visibility="Hidden"/>
+        <Label x:Name="lblMsg" Content="" HorizontalAlignment="Left" Margin="597,254,0,0" VerticalAlignment="Top"/>
+        <Button x:Name="btnUpdate" Content="Update Discount" HorizontalAlignment="Left" Margin="253,145,0,0" VerticalAlignment="Top" Width="75" Height="24" Click="btnUpdate_Click"/>
+        <Button x:Name="btnTest" Content="Test" HorizontalAlignment="Left" Margin="90,190,0,0" VerticalAlignment="Top" Width="76" Click="btnTest_Click"/>
+        <Button x:Name="btnCalculator" Content="Gemel Calculator" HorizontalAlignment="Left" Margin="253,239,0,0" VerticalAlignment="Top" Width="105" Click="btnCalculator_Click"/>
+        <Button x:Name="btnCalculatorSort" Content="Calculator with Sort" HorizontalAlignment="Left" Margin="547,280,0,0" VerticalAlignment="Top" Width="156" Click="btnCalculatorSort_Click"/>
+        <Button x:Name="btnCheckFiles" Content="Check Files" HorizontalAlignment="Left" Margin="90,239,0,0" VerticalAlignment="Top" Width="75" Click="btnCheckFiles_Click"/>
+        <Button x:Name="btnCalculatorSort5" Content="Calculator with Sort 5" HorizontalAlignment="Left" Margin="547,323,0,0" VerticalAlignment="Top" Width="156"   RenderTransformOrigin="0.429,3.85" Click="btnCalculatorSort5_Click"/>
+        <Button x:Name="btnCalculatorSort6" Content="Calculator with Sort 6" HorizontalAlignment="Left" Margin="547,367,0,0" VerticalAlignment="Top" Width="156" Click="btnCalculatorSort6_Click" />
+        <Button  x:Name="btnMakeExcelFMRLastDay" Content="Make Excel FMR Last" HorizontalAlignment="Left" Margin="547,145,0,0" VerticalAlignment="Top" Width="125" Click="btnMakeExcelFMRLastDay_Click"/>
+
+    </Grid>
+</Window>

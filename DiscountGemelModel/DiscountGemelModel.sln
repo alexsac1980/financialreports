@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.28803.452
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiscountGemelModel", "DiscountGemelModel.csproj", "{9DB306BF-6F30-472E-BF65-C6823F380F66}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9DB306BF-6F30-472E-BF65-C6823F380F66}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9DB306BF-6F30-472E-BF65-C6823F380F66}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9DB306BF-6F30-472E-BF65-C6823F380F66}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9DB306BF-6F30-472E-BF65-C6823F380F66}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8DD92476-773D-4D13-8DA4-974A6862BC6E}
+	EndGlobalSection
+EndGlobal

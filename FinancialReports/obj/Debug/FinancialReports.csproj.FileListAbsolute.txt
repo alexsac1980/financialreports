@@ -1,0 +1,16 @@
+D:\WorknetUpdates\FinancialReports\FinancialReports\bin\Debug\FinancialReports.exe.config
+D:\WorknetUpdates\FinancialReports\FinancialReports\obj\Debug\FinancialReports.exe
+D:\WorknetUpdates\FinancialReports\FinancialReports\obj\Debug\FinancialReports.pdb
+D:\WorknetUpdates\FinancialReports\FinancialReports\bin\Debug\FinancialReports.exe
+D:\WorknetUpdates\FinancialReports\FinancialReports\bin\Debug\FinancialReports.pdb
+D:\WorknetUpdates\FinancialReports\FinancialReports\obj\Debug\MainWindow.g.cs
+D:\WorknetUpdates\FinancialReports\FinancialReports\obj\Debug\App.g.cs
+D:\WorknetUpdates\FinancialReports\FinancialReports\obj\Debug\FinancialReports_MarkupCompile.cache
+D:\WorknetUpdates\FinancialReports\FinancialReports\obj\Debug\FinancialReports_MarkupCompile.lref
+D:\WorknetUpdates\FinancialReports\FinancialReports\obj\Debug\MainWindow.baml
+D:\WorknetUpdates\FinancialReports\FinancialReports\obj\Debug\FinancialReports.g.resources
+D:\WorknetUpdates\FinancialReports\FinancialReports\obj\Debug\FinancialReports.Properties.Resources.resources
+D:\WorknetUpdates\FinancialReports\FinancialReports\obj\Debug\FinancialReports.csproj.GenerateResource.Cache
+D:\WorknetUpdates\FinancialReports\FinancialReports\obj\Debug\FinancialReports.csprojAssemblyReference.cache
+D:\WorknetUpdates\FinancialReports\FinancialReports\obj\Debug\FinancialReports.csproj.ResolveComReference.cache
+D:\WorknetUpdates\FinancialReports\FinancialReports\obj\Debug\FinancialReports.csproj.CoreCompileInputs.cache

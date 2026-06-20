@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://infodist.magna.isa.gov.il" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="Service" targetNamespace="http://infodist.magna.isa.gov.il" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://infodist.magna.isa.gov.il/Imports">
+      <xsd:import schemaLocation="http://infodist.magna.isa.gov.il/Interface/Service.svc?xsd=xsd0" namespace="http://infodist.magna.isa.gov.il" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IService_GetLastReportID_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetLastReportID" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetLastReportID_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetLastReportIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetReportList_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetReportList" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetReportList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetReportListResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetReportListXml_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetReportListXml" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetReportListXml_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetReportListXmlResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetLUTDataXml_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetLUTDataXml" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetLUTDataXml_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetLUTDataXmlResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetReportFile_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetReportFile" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetReportFile_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetReportFileResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetReportFileByteArray_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetReportFileByteArray" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetReportFileByteArray_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetReportFileByteArrayResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IService">
+    <wsdl:operation name="GetLastReportID">
+      <wsdl:input wsaw:Action="http://infodist.magna.isa.gov.il/IService/GetLastReportID" message="tns:IService_GetLastReportID_InputMessage" />
+      <wsdl:output wsaw:Action="http://infodist.magna.isa.gov.il/IService/GetLastReportIDResponse" message="tns:IService_GetLastReportID_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetReportList">
+      <wsdl:input wsaw:Action="http://infodist.magna.isa.gov.il/IService/GetReportList" message="tns:IService_GetReportList_InputMessage" />
+      <wsdl:output wsaw:Action="http://infodist.magna.isa.gov.il/IService/GetReportListResponse" message="tns:IService_GetReportList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetReportListXml">
+      <wsdl:input wsaw:Action="http://infodist.magna.isa.gov.il/IService/GetReportListXml" message="tns:IService_GetReportListXml_InputMessage" />
+      <wsdl:output wsaw:Action="http://infodist.magna.isa.gov.il/IService/GetReportListXmlResponse" message="tns:IService_GetReportListXml_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLUTDataXml">
+      <wsdl:input wsaw:Action="http://infodist.magna.isa.gov.il/IService/GetLUTDataXml" message="tns:IService_GetLUTDataXml_InputMessage" />
+      <wsdl:output wsaw:Action="http://infodist.magna.isa.gov.il/IService/GetLUTDataXmlResponse" message="tns:IService_GetLUTDataXml_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetReportFile">
+      <wsdl:input wsaw:Action="http://infodist.magna.isa.gov.il/IService/GetReportFile" message="tns:IService_GetReportFile_InputMessage" />
+      <wsdl:output wsaw:Action="http://infodist.magna.isa.gov.il/IService/GetReportFileResponse" message="tns:IService_GetReportFile_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetReportFileByteArray">
+      <wsdl:input wsaw:Action="http://infodist.magna.isa.gov.il/IService/GetReportFileByteArray" message="tns:IService_GetReportFileByteArray_InputMessage" />
+      <wsdl:output wsaw:Action="http://infodist.magna.isa.gov.il/IService/GetReportFileByteArrayResponse" message="tns:IService_GetReportFileByteArray_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IService" type="tns:IService">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetLastReportID">
+      <soap:operation soapAction="http://infodist.magna.isa.gov.il/IService/GetLastReportID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetReportList">
+      <soap:operation soapAction="http://infodist.magna.isa.gov.il/IService/GetReportList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetReportListXml">
+      <soap:operation soapAction="http://infodist.magna.isa.gov.il/IService/GetReportListXml" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLUTDataXml">
+      <soap:operation soapAction="http://infodist.magna.isa.gov.il/IService/GetLUTDataXml" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetReportFile">
+      <soap:operation soapAction="http://infodist.magna.isa.gov.il/IService/GetReportFile" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetReportFileByteArray">
+      <soap:operation soapAction="http://infodist.magna.isa.gov.il/IService/GetReportFileByteArray" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="Service">
+    <wsdl:port name="BasicHttpBinding_IService" binding="tns:BasicHttpBinding_IService">
+      <soap:address location="http://infodist.magna.isa.gov.il/Interface/Service.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

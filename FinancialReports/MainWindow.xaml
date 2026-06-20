@@ -1,0 +1,25 @@
+﻿<Window x:Class="FinancialReports.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FinancialReports"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="350" Width="525" Loaded="Window_Loaded">
+    <Grid>
+        <Button x:Name="btnStart" Content="Start" HorizontalAlignment="Left" Margin="27,43,0,0" VerticalAlignment="Top" Width="75" Click="btnStart_Click"/>
+        <Button x:Name="btnProcess" Content="Process" HorizontalAlignment="Left" Margin="27,91,0,0" VerticalAlignment="Top" Width="75" Click="btnProcess_Click" RenderTransformOrigin="0.5,0.5"/>
+        <Button x:Name="btnReport" Content="Report" HorizontalAlignment="Left" Margin="27,151,0,0" VerticalAlignment="Top" Width="75" Click="btnReport_Click"/>
+        <Button x:Name="btnMutual" Content="Mutual" HorizontalAlignment="Left" Margin="27,202,0,0" VerticalAlignment="Top" Width="75" Click="btnMutual_Click"/>
+        <Button x:Name="Move203" Content="Move 203" HorizontalAlignment="Left" Margin="27,252,0,0" VerticalAlignment="Top" Width="75" Click="Move203_Click"/>
+        <Button x:Name="btnDbIsrael" Content="DB Israel" HorizontalAlignment="Left" Margin="399,48,0,0" VerticalAlignment="Top" Width="75" Click="btnDbIsrael_Click"/>
+        <Button x:Name="btnFmrReports" Content="Fmr Reports" HorizontalAlignment="Left" Margin="283,171,0,0" VerticalAlignment="Top" Width="75" Click="btnFmrReports_Click"/>
+        <Button x:Name="btnStartFmr" Content="Start FMR" HorizontalAlignment="Left" Margin="162,43,0,0" VerticalAlignment="Top" Width="75" Click="btnStartFmr_Click"/>
+        <Button x:Name="btnPeriod" Content="Period" HorizontalAlignment="Left" Margin="152,223,0,0" VerticalAlignment="Top" Width="75" Click="btnPeriod_Click"/>
+        <Button x:Name="btnK203" Content="K203 16" HorizontalAlignment="Left" Margin="283,237,0,0" VerticalAlignment="Top" Width="75" Click="btnK203_Click"/>
+        <Button x:Name="btnK203_1" Content="K203 1" HorizontalAlignment="Left" Margin="294,273,0,0" VerticalAlignment="Top" Width="75" Click="btnK203_1_Click" />
+        <Button x:Name="btnBigId" Content="Big Id" HorizontalAlignment="Left" Margin="152,266,0,0" VerticalAlignment="Top" Width="75" Click="btnBigId_Click"/>
+        <Button x:Name="btnEntropy" Content="Entropy" HorizontalAlignment="Left" Margin="399,171,0,0" VerticalAlignment="Top" Width="75" Click="btnEntropy_Click"/>
+
+    </Grid>
+</Window>

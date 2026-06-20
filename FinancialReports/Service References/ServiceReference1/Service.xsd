@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://infodist.magna.isa.gov.il" elementFormDefault="qualified" targetNamespace="http://infodist.magna.isa.gov.il" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="GetLastReportID">
+    <xs:complexType />
+  </xs:element>
+  <xs:element name="GetLastReportIDResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="1" maxOccurs="1" name="GetLastReportIDResult" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetReportList">
+    <xs:complexType />
+  </xs:element>
+  <xs:element name="GetReportListResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="1" maxOccurs="1" name="GetReportListResult" type="tns:ErrorCode" />
+        <xs:element minOccurs="0" maxOccurs="1" name="xmlString" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:simpleType name="ErrorCode">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Successful" />
+      <xs:enumeration value="GeneralError" />
+      <xs:enumeration value="ReportNotExist" />
+      <xs:enumeration value="ReportIDInvalidValue" />
+      <xs:enumeration value="ReportTypeInvalidValue" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:element name="GetReportListXml">
+    <xs:complexType />
+  </xs:element>
+  <xs:element name="GetReportListXmlResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" maxOccurs="1" name="GetReportListXmlResult" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLUTDataXml">
+    <xs:complexType />
+  </xs:element>
+  <xs:element name="GetLUTDataXmlResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" maxOccurs="1" name="GetLUTDataXmlResult" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetReportFile">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="1" maxOccurs="1" name="reportID" type="xs:int" />
+        <xs:element minOccurs="1" maxOccurs="1" name="fileType" type="tns:FileTypes" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:simpleType name="FileTypes">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Html" />
+      <xs:enumeration value="Xml" />
+      <xs:enumeration value="Zip" />
+      <xs:enumeration value="Xbrl" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:element name="GetReportFileResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" maxOccurs="1" name="GetReportFileResult" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetReportFileByteArray">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="1" maxOccurs="1" name="reportID" type="xs:int" />
+        <xs:element minOccurs="1" maxOccurs="1" name="fileType" type="tns:FileTypes" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetReportFileByteArrayResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="1" maxOccurs="1" name="GetReportFileByteArrayResult" type="tns:ErrorCode" />
+        <xs:element minOccurs="0" maxOccurs="1" name="buffer" type="xs:base64Binary" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

@@ -1,0 +1,63 @@
+<?xml version="1.0"?>
+<xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="ROWSET">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="DESCRIPTION1" type="xs:string" />
+        <xs:element minOccurs="0" name="DESCRIPTION2" type="xs:string" />
+        <xs:element minOccurs="0" name="DESCRIPTION3" type="xs:string" />
+        <xs:element minOccurs="0" maxOccurs="unbounded" name="ROW">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="ID" type="xs:unsignedShort" />
+              <xs:element minOccurs="0" name="SHM_KRN" type="xs:string" />
+              <xs:element minOccurs="0" name="TAARICH_HAFAKAT_HADOCH" type="xs:string" />
+              <xs:element minOccurs="0" name="SUG_KRN" type="xs:string" />
+              <xs:element minOccurs="0" name="SHM_TAAGID_SHOLET" type="xs:string" />
+              <xs:element minOccurs="0" name="SUG_TAAGID_SHOLET" type="xs:string" />
+              <xs:element minOccurs="0" name="TKUFAT_DIVUACH" type="xs:unsignedInt" />
+              <xs:element minOccurs="0" name="HAFKADOT_LLO_HAAVAROT" type="xs:decimal" />
+              <xs:element minOccurs="0" name="MSHICHOT_LLO_HAAVAROT" type="xs:decimal" />
+              <xs:element minOccurs="0" name="HAAVAROT_BEIN_HAKUPOT" type="xs:decimal" />
+              <xs:element minOccurs="0" name="TZVIRA_NETO" type="xs:decimal" />
+              <xs:element minOccurs="0" name="YITRAT_NCHASIM_LSOF_TKUFA" type="xs:decimal" />
+              <xs:element minOccurs="0" name="SHIUR_DMEI_NIHUL_AHARON" />
+              <xs:element minOccurs="0" name="TSUA_NOMINALIT_BRUTO_HODSHIT" type="xs:decimal" />
+              <xs:element minOccurs="0" name="TSUA_MITZT_MI_THILAT_SHANA" type="xs:string" />
+              <xs:element minOccurs="0" name="TSUA_MEMUZAAT_36_HODASHIM" type="xs:string" />
+              <xs:element minOccurs="0" name="TSUA_MEMUZAAT_60_HODASHIM" type="xs:string" />
+              <xs:element minOccurs="0" name="TSUA_MITZTABERET_36_HODASHIM" type="xs:string" />
+              <xs:element minOccurs="0" name="TSUA_MITZTABERET_60_HODASHIM" type="xs:string" />
+              <xs:element minOccurs="0" name="TSUA_SHNATIT_MEMUZAAT_3_SHANIM" type="xs:string" />
+              <xs:element minOccurs="0" name="TSUA_SHNATIT_MEMUZAAT_5_SHANIM" type="xs:string" />
+              <xs:element minOccurs="0" name="STIAT_TEKEN_36_HODASHIM" type="xs:string" />
+              <xs:element minOccurs="0" name="STIAT_TEKEN_60_HODASHIM" type="xs:string" />
+              <xs:element minOccurs="0" name="MATZAV_DIVUACH" type="xs:string" />
+              <xs:element minOccurs="0" name="ALPHA_SHNATI" type="xs:string" />
+              <xs:element minOccurs="0" name="BETA_TA100" type="xs:string" />
+              <xs:element minOccurs="0" name="BETA_AGACH_KONTZERNIOT_TZMUDOT" type="xs:string" />
+              <xs:element minOccurs="0" name="BETA_AGACH_MEM_LO_TZMUDOT" type="xs:string" />
+              <xs:element minOccurs="0" name="BETA_AGACH_MEMSHALTIOT_TZMUDOT" type="xs:string" />
+              <xs:element minOccurs="0" name="BETA_HUTZ_LAARETZ" type="xs:string" />
+              <xs:element minOccurs="0" name="R_SQUARED" type="xs:string" />
+              <xs:element minOccurs="0" name="SHARP_TSUA_HETZYONIT_ANAF" />
+              <xs:element minOccurs="0" name="SHARP_TSUA_HETZYONIT_ALL" />
+              <xs:element minOccurs="0" name="SHARP_RIBIT_HASRAT_SIKUN" />
+              <xs:element minOccurs="0" name="YAHAS_NEZILUT" />
+              <xs:element minOccurs="0" name="SHM_HEVRA_MENAHELET" type="xs:string" />
+              <xs:element minOccurs="0" name="SHIUR_D_NIHUL_AHARON_HAFKADOT" />
+              <xs:element minOccurs="0" name="SHIUR_D_NIHUL_AHARON_NCHASIM" />
+              <xs:element minOccurs="0" name="ODEF_GIRAON_ACTUARI_AHARON" type="xs:decimal" />
+              <xs:element minOccurs="0" name="YR_ODEF_GIRAON_ACTUARI_AHARON" type="xs:unsignedShort" />
+              <xs:element minOccurs="0" name="ODEF_GIRAON_ACTUARI_LETKUFA" />
+              <xs:element minOccurs="0" name="TSUA_NOM_HASHKAOT_HOFSHIOT" type="xs:decimal" />
+              <xs:element minOccurs="0" name="NUM_HEVRA" type="xs:unsignedInt" />
+              <xs:element minOccurs="0" name="TAARICH_SIUM_PEILUT" />
+              <xs:element minOccurs="0" name="ID_MASLUL_RISHUY" type="xs:unsignedShort" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

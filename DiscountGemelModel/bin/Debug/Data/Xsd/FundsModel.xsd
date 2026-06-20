@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+	<xs:element name="NewDataSet">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element maxOccurs="unbounded" name="GemelModel">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="Fund_id" type="xs:unsignedShort" />
+							<xs:element name="Name_short" type="xs:string" />
+							<xs:element name="Fund_subtype_id" type="xs:unsignedByte" />
+							<xs:element name="ManagerName" type="xs:string" />
+							<xs:element name="RiskGroupFinal" type="xs:unsignedByte" />
+							<xs:element minOccurs="0" name="TotalScore" type="xs:decimal" />
+							<xs:element name="Smiles" type="xs:unsignedByte" />
+							<xs:element name="Medurag" type="xs:unsignedByte" />
+							<xs:element minOccurs="0" name="Keren_id" type="xs:unsignedShort" />
+							<xs:element name="name_hebrew" type="xs:string" />
+							<xs:element name="ReportDate" type="xs:dateTime" />
+							<xs:element minOccurs="0" name="Total_assets" type="xs:decimal" />
+							<xs:element minOccurs="0" name="TotalAssetsYearAgo" type="xs:decimal" />
+							<xs:element name="Fund_start_date" type="xs:dateTime" />
+							<xs:element minOccurs="0" name="ManagerFeeAsset" type="xs:decimal" />
+							<xs:element name="FeeNeto" type="xs:decimal" />
+							<xs:element name="Management_id" type="xs:unsignedShort" />
+							<xs:element minOccurs="0" name="YieldYear" type="xs:decimal" />
+							<xs:element minOccurs="0" name="Yield2Year" type="xs:decimal" />
+							<xs:element minOccurs="0" name="Yield3Year1" type="xs:decimal" />
+							<xs:element minOccurs="0" name="Yield3YearM" type="xs:decimal" />
+							<xs:element minOccurs="0" name="Yield5YearM" type="xs:decimal" />
+							<xs:element name="PercentA" type="xs:decimal" />
+							<xs:element name="PercentB" type="xs:decimal" />
+							<xs:element name="PercentC" type="xs:decimal" />
+							<xs:element name="PercentD" type="xs:decimal" />
+							<xs:element name="PercentE" type="xs:decimal" />
+							<xs:element minOccurs="0" name="CurrencyExposure" type="xs:decimal" />
+							<xs:element name="EquityExposure" type="xs:decimal" />
+							<xs:element name="PercentCD" type="xs:decimal" />
+							<xs:element name="PercentECEqEx" type="xs:decimal" />
+							<xs:element name="ChosenRisk" type="xs:decimal" />
+							<xs:element name="RiskGroup" type="xs:unsignedByte" />
+							<xs:element name="MaxCurrencyExposure" type="xs:decimal" />
+							<xs:element minOccurs="0" name="CurrencyExposureDiff" type="xs:decimal" />
+							<xs:element minOccurs="0" name="CurrencyViolation" type="xs:decimal" />
+							<xs:element minOccurs="0" name="Manager_Fee" type="xs:decimal" />
+							<xs:element name="ManagerFeeWeight" type="xs:unsignedByte" />
+							<xs:element minOccurs="0" name="Manager_FeeAdj" type="xs:decimal" />
+							<xs:element minOccurs="0" name="ManagerFeeScore" type="xs:decimal" />
+							<xs:element minOccurs="0" name="ServMof" type="xs:decimal" />
+							<xs:element name="ServiceMofWeight" type="xs:unsignedByte" />
+							<xs:element minOccurs="0" name="ServMofAdj" type="xs:decimal" />
+							<xs:element minOccurs="0" name="ServiceMofScore" type="xs:decimal" />
+							<xs:element minOccurs="0" name="Yield3Year" type="xs:decimal" />
+							<xs:element name="Yield3YearsWeight" type="xs:unsignedByte" />
+							<xs:element minOccurs="0" name="Yield3YearAdj" type="xs:decimal" />
+							<xs:element minOccurs="0" name="Yield3YearScore" type="xs:decimal" />
+							<xs:element minOccurs="0" name="Sharp3Year" type="xs:decimal" />
+							<xs:element name="Sharp3YearsWeight" type="xs:decimal" />
+							<xs:element minOccurs="0" name="Sharp3YearAdj" type="xs:decimal" />
+							<xs:element minOccurs="0" name="Sharp3YearScore" type="xs:decimal" />
+							<xs:element minOccurs="0" name="StDev3Year" type="xs:decimal" />
+							<xs:element name="StDev3YearsWeight" type="xs:unsignedByte" />
+							<xs:element minOccurs="0" name="StDev3YearAdj" type="xs:decimal" />
+							<xs:element minOccurs="0" name="StDev3YearScore" type="xs:decimal" />
+							<xs:element minOccurs="0" name="SV3Year" type="xs:decimal" />
+							<xs:element name="NegativeYiels3YearsWeight" type="xs:decimal" />
+							<xs:element minOccurs="0" name="SV3YearAdj" type="xs:decimal" />
+							<xs:element minOccurs="0" name="SV3YearScore" type="xs:decimal" />
+							<xs:element minOccurs="0" name="Yield5Year" type="xs:decimal" />
+							<xs:element name="Yield5YearsWeight" type="xs:decimal" />
+							<xs:element minOccurs="0" name="Yield5YearAdj" type="xs:decimal" />
+							<xs:element minOccurs="0" name="Yield5YearScore" type="xs:decimal" />
+							<xs:element minOccurs="0" name="Sharp5Year" type="xs:decimal" />
+							<xs:element name="Sharp5YearsWeight" type="xs:decimal" />
+							<xs:element minOccurs="0" name="Sharp5YearAdj" type="xs:decimal" />
+							<xs:element minOccurs="0" name="Sharp5YearScore" type="xs:decimal" />
+							<xs:element minOccurs="0" name="StDev5Year" type="xs:decimal" />
+							<xs:element name="StDev5YearsWeight" type="xs:decimal" />
+							<xs:element minOccurs="0" name="StDev5YearAdj" type="xs:decimal" />
+							<xs:element minOccurs="0" name="StDev5YearScore" type="xs:decimal" />
+							<xs:element minOccurs="0" name="SV5Year" type="xs:decimal" />
+							<xs:element name="NegativeYiels5YearsWeight" type="xs:decimal" />
+							<xs:element minOccurs="0" name="SV5YearAdj" type="xs:decimal" />
+							<xs:element minOccurs="0" name="SV5YearScore" type="xs:decimal" />
+							<xs:element name="ConsistencyIndex" type="xs:decimal" />
+							<xs:element name="ConsistencyIndexWeight" type="xs:unsignedByte" />
+							<xs:element minOccurs="0" name="ConsistencyIndexAdj" type="xs:decimal" />
+							<xs:element minOccurs="0" name="ConsistencyIndexScore" type="xs:decimal" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+				<xs:element maxOccurs="unbounded" name="BituahModel">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="Fund_id" type="xs:unsignedInt" />
+							<xs:element name="Name_short" type="xs:string" />
+							<xs:element name="Fund_subtype_id" type="xs:unsignedByte" />
+							<xs:element name="Fund_subtype_name" type="xs:string" />
+							<xs:element name="RiskGroupFinal" type="xs:unsignedByte" />
+							<xs:element name="PercentA" type="xs:decimal" />
+							<xs:element name="PercentB" type="xs:decimal" />
+							<xs:element name="PercentC" type="xs:decimal" />
+							<xs:element name="PercentD" type="xs:double" />
+							<xs:element name="PercentE" type="xs:double" />
+							<xs:element name="CurrencyExposure" type="xs:decimal" />
+							<xs:element name="EquityExposure" type="xs:decimal" />
+							<xs:element name="PercentCD" type="xs:double" />
+							<xs:element name="PercentECEq" type="xs:double" />
+							<xs:element name="ChosenRisk" type="xs:double" />
+							<xs:element name="RiskGroup" type="xs:unsignedByte" />
+							<xs:element name="MaxCurrencyExposure" type="xs:decimal" />
+							<xs:element name="CurrencyExposureDiff" type="xs:decimal" />
+							<xs:element minOccurs="0" name="CurrencyViolation" type="xs:decimal" />
+							<xs:element minOccurs="0" name="Yield2Years" type="xs:decimal" />
+							<xs:element minOccurs="0" name="Yield3Years" type="xs:decimal" />
+							<xs:element minOccurs="0" name="YieldYear" type="xs:decimal" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>

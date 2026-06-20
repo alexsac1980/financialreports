@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+	<xs:element name="ROWSET">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="DESCRIPTION" type="xs:string" />
+				<xs:element maxOccurs="unbounded" name="ROW">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="ID_KRN" type="xs:unsignedShort" />
+							<xs:element name="SHM_KRN" type="xs:string" />
+							<xs:element name="TKF_DIVUACH" type="xs:unsignedInt" />
+							<xs:element name="KVUTZAT_NECHASIM" type="xs:string" />
+							<xs:element name="ID_SUG_NECHES_KVUTZA" type="xs:unsignedShort" />
+							<xs:element name="ID_SUG_NECHES" type="xs:unsignedShort" />
+							<xs:element name="SHM_SUG_NECHES" type="xs:string" />
+							<xs:element name="SCHUM_SUG_NECHES" default="0" type="xs:decimal" />
+							<xs:element name="ACHUZ_SUG_NECHES" default="0" type="xs:decimal" />
+							<xs:element name="ID_MASLUL_RISHUY" type="xs:unsignedShort" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>
